@@ -65,3 +65,14 @@ I struggled with the braces and brackets when using map(). When I did not unders
 
 ## Whether I Used AI
 Yes, I used AI to unpack and explain parts I did not understand. Analogies and practice questions helped me understand better.
+
+
+# Assignment Notes: Week 6 Expense Tracker
+
+## What I Built
+I built an expense tracker using an array of expense objects. I wrote functions to add an expense, total the spending, total each category, find the most expensive purchase, format the details and check the budget.
+
+## What Got Me Stuck
+
+
+## Whether I Used AI
