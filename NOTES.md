@@ -73,6 +73,7 @@ Yes, I used AI to unpack and explain parts I did not understand. Analogies and p
 I built an expense tracker using an array of expense objects. I wrote functions to add an expense, total the spending, total each category, find the most expensive purchase, format the details and check the budget.
 
 ## What Got Me Stuck
-
+This was a bit challenging for me as a mini project in JavaScript. I had to think through the different parts of the expense tracker, naming variables and functions, and using loops and other methods from previous lessons. I also struggled with structuring the code and placing the closing brackets correctly.
 
 ## Whether I Used AI
+Yes, AI helped me fix errors and understand the methods.

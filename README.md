@@ -80,3 +80,18 @@ You do **not** need `module.exports`. Just write the functions normally.
 This repo's `package.json` says `"type": "commonjs"`. Leave it until Week 10,
 when the lessons ask you to change it to `"module"` yourself. Do not run
 `npm init` in this repo — it already has a `package.json`.
+
+
+
+## Week 6 Expense Tracker
+
+### What it does
+Tracks expenses in Ghana cedis. It shows all purchases, total spending, spending per category, the most expensive purchase and a budget warning. It also adds an expense without changing the original list.
+
+### How to run
+Open a terminal in the assignment folder and run:
+
+node week06-expense-tracker.js
+
+### What I found hard
+I found naming functions and variables, structuring the code and placing closing brackets challenging. I also needed help understanding some methods from previous lessons.
