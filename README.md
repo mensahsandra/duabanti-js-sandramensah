@@ -83,7 +83,7 @@ when the lessons ask you to change it to `"module"` yourself. Do not run
 
 
 
-## Week 6 Expense Tracker
+## Week 06 Expense Tracker
 
 ### What it does
 Tracks expenses in Ghana cedis. It shows all purchases, total spending, spending per category, the most expensive purchase and a budget warning. It also adds an expense without changing the original list.
