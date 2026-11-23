@@ -77,3 +77,15 @@ This was a bit challenging for me as a mini project in JavaScript. I had to thin
 
 ## Whether I Used AI
 Yes, AI helped me fix errors and understand the methods.
+
+
+# Assignment Notes: Week 7 Class Design
+
+## What I Built
+I built a simple tracker for my DuabaNti assignments. I created three assignment objects and printed their summaries. I also made a coding assignment class that uses the regular assignment details and shows whether a repo link is needed. I tested it by marking the Expense Tracker as submitted.
+
+## What Got Me Stuck
+This week felt a bit difficult. At first, I thought an object with a method was a class. I also got confused about what `this` refers to and why `super()` has to come before it in the child class. I’d say I’m at about 7/10 with my understanding now. I can follow the code, but I still need more practice writing a class on my own.
+
+## Whether I Used AI
+Yes, I used AI to explain classes with analogies and helped me fix errors and understand the class (template) design.
