@@ -100,4 +100,4 @@ I fixed seven bugs in an existing JavaScript program that prints student average
 I got stuck at Bug 4 for awhile. I didn’t know why the debugger wasn’t showing anything after i run, but rather seeing the TypeError at debug Console. I kept running the debugger but the program kept crashing before it ever called hasPassed().
 
 ## Whether I Used AI
-Yes, when I got stuck and didnt know what next to do, It suggested a separate test for hasPassed() and helped me understand what I saw in both the debugger and debug console.
+No, when I got stuck and didnt know what next to do, I shared my challenge with a collegue, suggested a separate test for hasPassed() and helped me understand what I saw in both the debugger and debug console.

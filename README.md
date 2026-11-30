@@ -135,7 +135,7 @@ Fixed it by changing "A"; to return "A"; and leaving the other branches alone. C
 ### Bug 4: hasPassed changed the score instead of comparing it
 I put a red dot next to if (score = PASS_MARK) { and pressed F5. I was checking the code line by line and one function at a time, but the program crashed and showed TypEerror at debug console, the debugger didn’t show anything and I didn’t know what to do next.
 
-i shared my confusion with AI, and a suggestion of adding console.log("Did 0 pass?", hasPassed(0)); above the call to report(students) so I could test hasPassed() before the crash.
+i shared my confusion with a collegue, and a suggestion of adding console.log("Did 0 pass?", hasPassed(0)); above the call to report(students) so I could test hasPassed() before the crash.
 I did and I ran the debugger again,this time it paused with score = 0. I pressed F10 and saw the score change to 50. The yellow highlight moved to return true;, even though a score of 0 should not pass.
 
 At 'if (score === PASS_MARK)', I changed = to === so the condition compares the score with PASS_MARK instead of changing it. Saved it and ran the test again. The console printed “Did 0 pass? false”, which confirmed the fix.
