@@ -89,3 +89,15 @@ This week felt a bit difficult. At first, I thought an object with a method was 
 
 ## Whether I Used AI
 Yes, I used AI to explain classes with analogies and helped me fix errors and understand the class (template) design.
+
+
+# Assignment Notes: Week 8 Bug Hunt
+
+## What I Built
+I fixed seven bugs in an existing JavaScript program that prints student averages and grades. I used the VS Code debugger to check what the code was doing line by line and ran the program again after making changes.
+
+## What Got Me Stuck
+I got stuck at Bug 4 for awhile. I didn’t know why the debugger wasn’t showing anything after i run, but rather seeing the TypeError at debug Console. I kept running the debugger but the program kept crashing before it ever called hasPassed().
+
+## Whether I Used AI
+Yes, when I got stuck and didnt know what next to do, It suggested a separate test for hasPassed() and helped me understand what I saw in both the debugger and debug console.
