@@ -116,7 +116,7 @@ I changed i <= scores.length to i < scores.length, so the loop stops before inde
 **How I’d prevent it:** 
 I’d check that the loop stops at the last valid index, which is one less than the array’s length.
 
-### Bug 2: Yaw’s average was NaN**
+### Bug 2: Yaw’s average was NaN
 I put a breakpoint on the 'return total / scores.length;' line under average() and checked Yaw’s values. His scores array was empty, so the loop didn’t run. That left total at 0 and scores.length at 0. The function tried to divide 0 by 0, which gives NaN.
 
 **Fix:**
