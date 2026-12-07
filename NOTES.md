@@ -101,3 +101,15 @@ I got stuck at Bug 4 for awhile. I didn’t know why the debugger wasn’t showi
 
 ## Whether I Used AI
 No, when I got stuck and didnt know what next to do, I shared my challenge with a collegue, suggested a separate test for hasPassed() and helped me understand what I saw in both the debugger and debug console.
+
+
+# Assignment Notes: Week 9 Fetch and wait
+## What I Built
+A program that shows how much Ghana cedis, a US dollar is worth.
+If it can't get the rate, it shows a message instead.
+
+## What Got Me Stuck
+I didn’t get why I needed two awaits at first, then got that the first waits for the server to reply, and the second waits for the data in the reply
+
+## Whether I Used AI
+Yes. I used AI to help me adapt the lesson example and go through the code. Everyday examples, like ordering food and waiting for a reply, helped me understand why there are two awaits. I can follow some of it now, but I still need to go through the lessons again and practise more.
