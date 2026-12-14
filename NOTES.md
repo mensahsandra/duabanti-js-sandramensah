@@ -113,3 +113,14 @@ I didn’t get why I needed two awaits at first, then got that the first waits f
 
 ## Whether I Used AI
 Yes. I used AI to help me adapt the lesson example and go through the code. Everyday examples, like ordering food and waiting for a reply, helped me understand why there are two awaits. I can follow some of it now, but I still need to go through the lessons again and practise more.
+
+
+Assignment Notes: Week 10 First Node Script
+What I Built
+A Node program that reads my lunch expenses from a JSON file, adds up the prices, and saves the total in a text file. I checked that the total was GH₵20.00. I also wrote a proposal for an opportunity tracker.
+
+What Got Me Stuck
+When I ran npm start, Node couldn’t find week10-node.js. Once I saved it in the same folder as package.json, the program ran and created the report.
+
+Whether I Used AI
+Yes, I used AI  

@@ -2,9 +2,13 @@
   "name": "duabanti-js",
   "version": "1.0.0",
   "private": true,
-  "type": "commonjs",
+  "type": "module",
   "description": "DuabaNti JavaScript programme — weekly assignments",
   "scripts": {
-    "check": "echo \"Check one week at a time, e.g.: node --test tests/week02.test.mjs\""
+    "check": "echo \"Check one week at a time, e.g.: node --test tests/week02.test.mjs\"",
+    "start": "node week10-node.js"
+  },
+  "dependencies": {
+    "chalk": "^6.0.1"
   }
 }
